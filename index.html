@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+<h1 class="titulo">ULTIMO DIA DE CLASES EN LA "ESFAR"</h1>
+
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+
+    <meta charset="UTF-8">
+    <title>Ultimo dia de clases ESFAR</title>
+    <link rel="icon" href="icono.png">
+
+
+
+
+    <!-- Bootstrap -->
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.0/css/bootstrap.min.css">
+
+    <!-- Fuentes -->
+    <link href="https://fonts.googleapis.com/css?family=Cinzel+Decorative&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <script>
+const topBtn = document.getElementById("topBtn");
+
+window.addEventListener("scroll", () => {
+    topBtn.style.display = window.scrollY > 300 ? "block" : "none";
+});
+
+topBtn.onclick = () => {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+};
+</script>
+
+
+  <audio autoplay loop hidden>
+    <source src="m.mp3" type="audio/mpeg">
+</audio>
+
+
+  <!-- LIGHTBOX -->
+<div id="lightbox">
+    <span id="cerrar">&times;</span>
+    <img id="lightbox-img">
+</div>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    const imagenes = document.querySelectorAll(".foto");
+    const lightbox = document.getElementById("lightbox");
+    const lightboxImg = document.getElementById("lightbox-img");
+    const cerrar = document.getElementById("cerrar");
+
+    imagenes.forEach(img => {
+        img.addEventListener("click", function () {
+            lightbox.style.display = "flex";
+            lightboxImg.src = this.src;
+        });
+    });
+
+    cerrar.addEventListener("click", function () {
+        lightbox.style.display = "none";
+    });
+
+    lightbox.addEventListener("click", function (e) {
+        if (e.target !== lightboxImg) {
+            lightbox.style.display = "none";
+        }
+    });
+
+});
+</script>
+
+
+<nav class="navbar navbar-inverse my_nav_bar">
+    <div class="container-fluid">
+        <div class="navbar-header">
+            <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#mynavbar">
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+            </button>
+        </div>
+
+        <div class="collapse navbar-collapse" id="mynavbar">
+            <ul class="nav navbar-nav">
+                <li><a href="#welcome">Inicio</a></li>
+                <li><a href="#galeria">Fotos</a></li>
+              
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- BIENVENIDA -->
+<section id="welcome">
+    <img src="img1.jpg" class="profile">
+    <h2>Último día de clases en la "Alfonso Reyes"</h2>
+</section>
+
+<!-- FOTO PRINCIPAL -->
+<section id="trabajos">
+    <h1>Así se vivió el último día de clases</h1>
+    <div class="line"></div>
+    <img src="i.jpg" class="foto">
+</section>
+
+<!-- VIDEOS -->
+
+
+<div class="tarjeta-link">
+    <h2>ABRE TU TARJETA NAVIDEÑA</h2>
+    <a href=" https://jose1176.github.io/targeta/" target="_blank">
+       <h2>  https://jose1176.github.io/targeta/ </h2>
+    </a>
+</div>
+
+
+<!-- GALERÍA -->
+<section id="galeria">
+    <h1>Galería de recuerdos</h1>
+    <div class="galeria">
+        <!-- del 11 al 70 -->
+<img src="11.jpg" class="foto reveal">
+<img src="12.jpg" class="foto reveal">
+<img src="13.jpg" class="foto reveal">
+<img src="14.jpg" class="foto reveal">
+<img src="15.jpg" class="foto reveal">
+<img src="16.jpg" class="foto reveal">
+<img src="17.jpg" class="foto reveal">
+<img src="18.jpg" class="foto reveal">
+<img src="19.jpg" class="foto reveal">
+<img src="20.jpg" class="foto reveal">
+
+<img src="21.jpg" class="foto reveal">
+<img src="22.jpg" class="foto reveal">
+<img src="23.jpg" class="foto reveal">
+<img src="24.jpg" class="foto reveal">
+<img src="25.jpg" class="foto reveal">
+<img src="26.jpg" class="foto reveal">
+<img src="27.jpg" class="foto reveal">
+<img src="28.jpg" class="foto reveal">
+<img src="29.jpg" class="foto reveal">
+<img src="30.jpg" class="foto reveal">
+
+<img src="31.jpg" class="foto reveal">
+<img src="32.jpg" class="foto reveal">
+<img src="33.jpg" class="foto reveal">
+<img src="34.jpg" class="foto reveal">
+<img src="35.jpg" class="foto reveal">
+<img src="36.jpg" class="foto reveal">
+<img src="38.jpg" class="foto reveal">
+<img src="39.jpg" class="foto reveal">
+<img src="40.jpg" class="foto reveal">
+
+<img src="41.jpg" class="foto reveal">
+<img src="42.jpg" class="foto reveal">
+<img src="43.jpg" class="foto reveal">
+<img src="44.jpg" class="foto reveal">
+<img src="45.jpg" class="foto reveal">
+<img src="46.jpg" class="foto reveal">
+<img src="47.jpg" class="foto reveal">
+<img src="48.jpg" class="foto reveal">
+<img src="49.jpg" class="foto reveal">
+<img src="50.jpg" class="foto reveal">
+
+<img src="51.jpg" class="foto reveal">
+<img src="52.jpg" class="foto reveal">
+<img src="53.jpg" class="foto reveal">
+<img src="54.jpg" class="foto reveal">
+<img src="55.jpg" class="foto reveal">
+<img src="56.jpg" class="foto reveal">
+<img src="57.jpg" class="foto reveal">
+<img src="58.jpg" class="foto reveal">
+<img src="59.jpg" class="foto reveal">
+<img src="60.jpg" class="foto reveal">
+
+<img src="61.jpg" class="foto reveal">
+<img src="62.jpg" class="foto reveal">
+<img src="63.jpg" class="foto reveal">
+<img src="64.jpg" class="foto reveal">
+<img src="65.jpg" class="foto reveal">
+<img src="66.jpg" class="foto reveal">
+<img src="67.jpg" class="foto reveal">
+<img src="68.jpg" class="foto reveal">
+<img src="69.jpg" class="foto reveal">
+<img src="70.jpg" class="foto reveal">
+
+
+    </div>
+</section>
+
+<script>
+const reveals = document.querySelectorAll(".foto, h1, h2, video");
+
+window.addEventListener("scroll", () => {
+    reveals.forEach(el => {
+        const top = el.getBoundingClientRect().top;
+        const height = window.innerHeight;
+        if (top < height - 100) {
+            el.classList.add("active");
+        }
+    });
+});
+</script>
+
+<button id="topBtn">↑</button>
+
+
+</body>
+</html>
